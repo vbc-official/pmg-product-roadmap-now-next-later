@@ -1,0 +1,17 @@
+{
+  "name": "pmg-product-roadmap-now-next-later",
+  "displayName": "Outcome-Driven Now-Next-Later Product Roadmaps (Xây dựng lộ trình sản phẩm Now-Next-Later định hướng kết quả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-product-roadmap-now-next-later",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Outcome-Driven Now-Next-Later Product Roadmaps | Xây dựng lộ trình sản phẩm Now-Next-Later định hướng kết quả - Thiết kế lộ trình sản phẩm Now-Next-Later tập trung vào kết quả kinh",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-product-roadmap-now-next-later (Xây dựng lộ trình sản phẩm Now-Next-Later định hướng kết quả) to my current task",
+    "Validate inputs and checklist for pmg-product-roadmap-now-next-later"
+  ]
+}
